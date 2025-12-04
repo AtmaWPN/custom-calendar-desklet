@@ -1,0 +1,8 @@
+{
+ "uuid": "calendar@atmaweapon",
+ "name": "Custom Calendar",
+ "description": "A calendar with custom images",
+ "icon": "folder-pictures",
+ "prevent-decorations": true
+}
+

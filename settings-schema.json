@@ -1,0 +1,27 @@
+{
+    "directory": {
+        "default": " ", 
+        "type": "filechooser", 
+        "description" : "Folder",
+        "allow-none" : false,
+        "select-dir" : true
+    },
+    "height": {
+        "default": 850,
+        "type": "spinbutton",
+        "min": 50,
+        "max": 2000,
+        "description" : "Height",
+        "units" : "pixels",
+        "step": 50
+    },
+    "width": {
+        "default": 1100,
+        "type": "spinbutton",
+        "min": 50,
+        "max": 2000,
+        "description" : "Width",
+        "units" : "pixels",
+        "step": 50
+    }
+}
